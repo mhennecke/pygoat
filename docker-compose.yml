@@ -2,7 +2,7 @@ version: "3.3"
 
 services:
   db:
-    image: postgres@sha256:4aea012537edfad80f98d870a36e6b90b4c09b27be7f4b4759d72db863baeebb
+    image: postgres@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6
     volumes:
       - ./data/db:/var/lib/postgresql/data
     environment:
